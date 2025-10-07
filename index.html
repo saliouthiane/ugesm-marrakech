@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UGESM</title>
+    <meta name="description" content=" UGESM est une organisation qui vise à soutenir les étudiants sénégalais au Maroc en offrant un soutien académique et social, ainsi qu'en organisant des événements qui renforcent la coopération et les échanges culturels.">
+    <meta name="keywords" content="UGESM marrakech. bourse amci bourse sééegal carte séjour ..">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="icon/ugesm.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="home" id="home">
+        <nav>
+            <h2>UGESM <span>MARRAKECH</span></h2>
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+            <ul id="menu-list">
+                <li><a href="Bourse/borse.html">bourse</a></li>
+                <li><a href="/info/info.html">Info</a></li>
+                <li><a href="index2/programme.html">Programme</a></li>
+                <li><a href="index2/publier.html">Publier</a></li>
+                <li><a href="https://t.me/Galerie_Ugesm_Marrakech" class="btn">Gallery</a></li>
+            </ul>
+        </nav>
+        
+        <div class="content">
+            <div class="container-texts">
+                <a href="bub/tafjriba.html" class="btn">Bibliothèque</a>
+                <div class="social">
+                    <a href="https://www.facebook.com/ugesm.marrakech?mibextid=ZbWKwL"><img src="icon/facebook.png" alt="Facebook"></a>
+                    <a href="https://t.me/Galerie_Ugesm_Marrakech"><img src="icon/telegram.png" alt="Telegram"></a>
+                    <a href="https://www.instagram.com/ugesm_marrakechii?igsh=MjlzbmVwOHIxbHQ3"><img src="icon/instagram.png" alt="Instagram"></a>
+                    <a href="https://youtube.com/@ugesmmarrakech?si=fZzBacwDSN2Ms-1v" target="_blank"><img src="icon/youtube.png" alt="YouTube"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- باقي الكود الخاص بالصفحة -->
+
+  
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu-list');
+            menu.classList.toggle('active');
+        }
+    </script>
+
+    <style>
+        /* إضافة ستايل للقائمة المتجاوبة */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+        }
+        nav h2 {
+            font-size: 1.5rem;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        .menu-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* إضافة تنسيق لعرض القائمة عموديًا عند تصغير الشاشة */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                flex-direction: column; /* عرض العناصر عموديًا */
+                background-color: #444;
+                position: absolute;
+                top: 60px;
+                right: 0;
+                width: 100%;
+                padding: 10px;
+                gap: 10px;
+            }
+            nav ul.active {
+                display: block; /* إظهار العناصر عند النقر */
+            }
+            .menu-toggle {
+                display: block; /* إظهار زر القائمة عند الشاشات الصغيرة */
+            }
+        }
+    </style>
+
+
+    
+    
+     <section id="ugesm">
+        <h2>Qui sommes-nous ?</h2>
+        <p>
+            "UGESM est une organisation qui vise à soutenir les étudiants sénégalais au Maroc en offrant un soutien académique et social, ainsi qu'en organisant des événements qui renforcent la coopération et les échanges culturels."        </p>
+    </section>
+    
+    <section id="team">
+        <h2>équipe de travail</h2>
+        <div class="team">
+            <a href="équip/rokhy.html">
+            <div class="team-member">
+                <img src="imgs/presi.jpg" alt="رئيس">
+                <h3>Rokhaya Ciss</h3>
+                <p>Secrétaire général</p>
+            </div>
+        </a>
+        <a href="équip/you.html">
+            <div class="team-member1">
+                <img src="imgs/YOU.jpg" alt="نائب رئيس">
+                <h3>Youssoupha Niang
+                </h3>
+                <p>Secrétaire général adjoint</p>
+            </div>
+        </a>
+           
+            <div class="team-member2">
+                <a href="équip/gora.html">
+                <img src="imgs/GORA.jpg" alt="رئيس">
+                <h3>Gora Thioune</h3>
+                <p>Chargé Académique et social</p>
+            </a>
+            </div>
+        <a href="équip/astou.html"> 
+            <div class="team-member3">
+                <img src="imgs/ASTOU.jpg" alt="رئيس">
+                <h3>Sokhna Astou Dia</h3>
+                <p>Chargée de Finance</p>
+            </div>
+        </a>
+        <a href="équip/toury.html">
+            <div class="team-member4">
+                <img src="imgs/TOURE.jpg" alt="رئيس">
+                <h3>Serigne Abdoulaye Touré</h3>
+                <p>Trésorier</p>
+            </div>
+        </a>
+        <a href="équip/am.html">
+            <div class="team-member5">
+                <img src="imgs/AMADOU.jpg" alt="رئيس">
+                <h3>Amadou Sarr</h3>
+                <p>Commissaire au compte</p>
+            </div>
+        </a>
+        <a href="équip/diallo.html">
+            <div class="team-member6">
+                <img src="imgs/MAMADOU.jpg" alt="رئيس">
+                <h3>Mamadou Diallo</h3>
+                <p>Chargé des relations extérieures</p>
+            </div>
+        </a>
+        <a href="équip/seydi.html">
+            <div class="team-member7">
+                <img src="imgs/MANSOUR.jpg" alt="رئيس">
+                <h3>M. Mansour Seydi</h3>
+                <p>Adjoint chargé des relations extérieures</p>
+            </div>
+        </a>
+        <a href="équip/ibra.html">
+            <div class="team-member8">
+                <img src="imgs/IBRAHIM.jpg" alt="رئيس">
+                <h3>Ibrahima Seydi</h3>
+                <p>Chargé communication</p>
+            </div>
+        </a>
+        <a href="équip/saliou.html">
+            <div class="team-member9">
+                <img src="imgs/SALIOU.jpg" alt="رئيس">
+                <h3>Saliou thiane</h3>
+                <p>Adjoint chargé communication</p>
+            </div>
+        </a>
+            <a href="équip/del.html">
+            <div class="team-member10">
+                <img src="imgs/DELPHINE.jpg" alt="رئيس">
+                <h3>Delphine Diouma Diouf</h3>
+                <p>Chargé culturel</p>
+            </div>
+        </a>
+        
+        <a href="équip/jean.html">
+            <div class="team-member11">
+                <img src="imgs/JEAN.jpg" alt="رئيس">
+                <h3>Jean François Malou</h3>
+                <p>Adjoint Chargé culturel</p>
+            </div>
+        </a>
+        <a href="équip/rokh.html">
+            <div class="team-member12">
+                <img src="imgs/ROKHY.jpg" alt="رئيس">
+                <h3>Rokhy Cissé</h3>
+                <p>Présidente Commission féminine</p>
+            </div>
+        </a>
+        <a href="équip/alasan.html">
+            <div class="team-member13">
+                <img src="imgs/ALSSANE.jpg" alt="رئيس">
+                <h3>Alssane Gueye</h3>
+                <p>Chargé d'organisation</p>
+            </div>
+        </a>
+        <a href="équip/chi.html">
+            <div class="team-member14">
+                <img src="imgs/CHEIKH.jpg" alt="رئيس">
+                <h3>Cheikh Tidiane Thiaw</h3>
+                <p>Adjoint Chargé d'organisation</p>
+            </div>
+        </a>
+            <a href="équip/sport.html">
+            <div class="team-member15">
+                <img src="imgs/MOUHAMED.jpg" alt="رئيس">
+                <h3>Mouhamed Niass</h3>
+                <p>Chargé du sport</p>
+            </div>
+        </a>
+        <a href="équip/fallou.html">
+            <div class="team-member16">
+                <img src="imgs/FALLOU.jpg" alt="رئيس">
+                <h3>Fallou Diouf</h3>
+                <p>Adjoint chargé du sport</p>
+            </div>
+        </a>
+        </div>
+    </section>
+    
+    <section id="gallery">
+        <h2>événements</h2>
+        <div class="gallery">
+            <a href="https://t.me/Galerie_Ugesm_Marrakech">
+            <div class="image-container">
+            <img src="imgs/korite.jpg"   alt="صورة 1">
+            <h1>tabaski</h1>
+         </div>
+        </a>
+        <a href="https://t.me/Galerie_Ugesm_Marrakech">
+         <div class="image-container1">
+            <img src="imgs/kori.jpg"   alt="صورة 1">
+            <h1>korite</h1>
+         </div>
+        </a>
+         <a href="équip/rokh.html">
+         <div class="image-container1">
+            <img src="imgs/jorne.jpg"   alt="صورة 1">
+            <h1>8 MARS</h1>
+           
+         </div>
+        </a>
+         <a href="équip/csport.html">
+         <div class="image-container1">
+            <img src="imgs/foot.jpg"   alt="صورة 1">
+            <h1>sports</h1>
+         </div>
+        </a>
+        </div>
+            
+    </section>
+    
+    
+    
+    <footer>
+        <p>© 2024 UGESM - جميع الحقوق محفوظة</p>
+    </footer>
+    
+    </body>
+    </html>
+</body>
+</html>
